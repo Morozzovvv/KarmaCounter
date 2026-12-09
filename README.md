@@ -1,4 +1,3 @@
-<img width="514" height="92" alt="image" src="https://github.com/user-attachments/assets/2b9274a1-dcba-40c6-b145-66039007f0e5" /><img width="514" height="92" alt="image" src="https://github.com/user-attachments/assets/6cf1a64d-66b2-4d2d-a9b7-58e0fec82a59" />
 💠 KarmaCounter — Система репутации и войс-радар для Discord
 
 KarmaCounter — это плагин для BetterDiscord, который добавляет в Discord живую систему социального рейтинга и защищает ваши голосовые каналы от нежелательных гостей. Все оценки синхронизируются через единую облачную базу в реальном времени — вы и ваши друзья всегда видите актуальную репутацию каждого участника сервера.
